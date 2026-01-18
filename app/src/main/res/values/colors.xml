@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep ocean theme -->
+    <color name="water_deep">#0D1B2A</color>
+    <color name="water_mid">#1B4965</color>
+    <color name="water_light">#277DA1</color>
+    <color name="water_surface">#3D9BC8</color>
+    
+    <!-- UI colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_90">#E6FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="black_50">#80000000</color>
+    <color name="black_30">#4D000000</color>
+    
+    <!-- Accent colors -->
+    <color name="gold">#FFD700</color>
+    <color name="gold_light">#FFEB3B</color>
+    <color name="green">#4CAF50</color>
+    <color name="green_light">#81C784</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+    <color name="blue">#2196F3</color>
+    <color name="blue_light">#80DEEA</color>
+    <color name="purple">#9B59B6</color>
+    <color name="pink">#E91E63</color>
+    <color name="coral">#FF7F50</color>
+    
+    <!-- Button colors with gradients -->
+    <color name="button_primary">#4CAF50</color>
+    <color name="button_primary_dark">#2E7D32</color>
+    <color name="button_secondary">#2196F3</color>
+    <color name="button_secondary_dark">#1565C0</color>
+    <color name="button_action">#00BCD4</color>
+    <color name="button_action_dark">#00838F</color>
+    <color name="button_reward">#FF9800</color>
+    <color name="button_reward_dark">#E65100</color>
+    <color name="button_buy">#8BC34A</color>
+    <color name="button_buy_dark">#558B2F</color>
+    
+    <!-- Card and chip backgrounds -->
+    <color name="card_bg">#30FFFFFF</color>
+    <color name="chip_bg">#50000000</color>
+</resources>

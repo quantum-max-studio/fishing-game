@@ -1,0 +1,43 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.fishaquarium.game'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.fishaquarium.game"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    
+    // AdMob
+    implementation 'com.google.android.gms:play-services-ads:22.6.0'
+    
+    // GSON for JSON serialization
+    implementation 'com.google.code.gson:gson:2.10.1'
+    
+    // Google Play Games Services for Leaderboard
+    implementation 'com.google.android.gms:play-services-games-v2:17.0.0'
+}

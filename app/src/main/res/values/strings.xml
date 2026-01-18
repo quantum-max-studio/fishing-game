@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fish Paradise</string>
+    <string name="play">Play</string>
+    <string name="shop">Shop</string>
+    <string name="feed">Feed</string>
+    <string name="cure">Cure</string>
+    <string name="sell">Sell</string>
+</resources>

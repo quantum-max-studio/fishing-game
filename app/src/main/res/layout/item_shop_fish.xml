@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="14dp"
+    android:layout_marginBottom="10dp"
+    android:gravity="center_vertical"
+    android:background="@drawable/card_shop_item"
+    android:elevation="4dp">
+
+    <!-- Fish Color/Icon -->
+    <FrameLayout
+        android:layout_width="48dp"
+        android:layout_height="48dp">
+        
+        <View
+            android:id="@+id/fishColor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/circle_fish" />
+        
+        <TextView
+            android:id="@+id/fishEmoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="🐠"
+            android:textSize="24sp" />
+    </FrameLayout>
+
+    <!-- Fish Info -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="14dp">
+
+        <TextView
+            android:id="@+id/txtFishName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Goldfish"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtFishValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💰 Sells for 150-300"
+            android:textSize="12sp"
+            android:textColor="#80FFFFFF"
+            android:layout_marginTop="2dp" />
+
+    </LinearLayout>
+
+    <!-- Price & Buy -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end">
+        
+        <TextView
+            android:id="@+id/txtFishPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💰 100"
+            android:textSize="14sp"
+            android:textColor="@color/gold"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnBuyFish"
+            android:layout_width="72dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="4dp"
+            android:text="BUY"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:stateListAnimator="@null"
+            android:background="@drawable/button_buy" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_water">
+
+    <!-- Splash Screen -->
+    <LinearLayout
+        android:id="@+id/splashContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/gradient_water">
+
+        <!-- Animated fish icon area -->
+        <FrameLayout
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_gravity="center">
+            
+            <!-- Glow effect -->
+            <View
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_gravity="center"
+                android:background="@drawable/glow_circle"
+                android:alpha="0.6" />
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="🐠"
+                android:textSize="80sp" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fish Paradise"
+            android:textSize="42sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.05"
+            android:shadowColor="#80000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌊 Grow • Feed • Cure • Sell 🌊"
+            android:textSize="16sp"
+            android:textColor="#B0FFFFFF"
+            android:letterSpacing="0.1"
+            android:layout_marginTop="8dp" />
+
+        <!-- Loading indicator -->
+        <LinearLayout
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:orientation="vertical"
+            android:gravity="center">
+            
+            <ProgressBar
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:indeterminateTint="#80DEEA"
+                style="?android:attr/progressBarStyle" />
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Diving in..."
+                android:textSize="14sp"
+                android:textColor="#80FFFFFF"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Main Menu -->
+    <LinearLayout
+        android:id="@+id/menuContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:visibility="gone"
+        android:background="@drawable/gradient_water">
+
+        <!-- Title Section -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+            
+            <FrameLayout
+                android:layout_width="120dp"
+                android:layout_height="120dp">
+                
+                <View
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/glow_circle"
+                    android:alpha="0.5" />
+                
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="🐠"
+                    android:textSize="64sp" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fish Paradise"
+                android:textSize="36sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:shadowColor="#80000000"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="4" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your underwater adventure awaits!"
+                android:textSize="14sp"
+                android:textColor="#80FFFFFF"
+                android:letterSpacing="0.05"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Stats Card -->
+        <LinearLayout
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:background="@drawable/card_background"
+            android:elevation="8dp">
+
+            <TextView
+                android:id="@+id/txtCoins"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💰 500"
+                android:textSize="32sp"
+                android:textColor="#FFD700"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium" />
+
+            <View
+                android:layout_width="100dp"
+                android:layout_height="1dp"
+                android:background="#30FFFFFF"
+                android:layout_marginVertical="12dp" />
+
+            <TextView
+                android:id="@+id/txtFishCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🐟 1 fish  |  🍞 20 food  |  💊 2 medicine"
+                android:textSize="14sp"
+                android:textColor="#B0FFFFFF"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <!-- Buttons -->
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="240dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="32dp"
+            android:text="🎮  START PLAYING"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:letterSpacing="0.05"
+            android:stateListAnimator="@null"
+            android:elevation="6dp"
+            android:background="@drawable/button_primary" />
+
+        <Button
+            android:id="@+id/btnShop"
+            android:layout_width="240dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:text="🛒  VISIT SHOP"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:letterSpacing="0.05"
+            android:stateListAnimator="@null"
+            android:elevation="4dp"
+            android:background="@drawable/button_secondary" />
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text="Reset Progress"
+            android:textSize="12sp"
+            android:textColor="#60FFFFFF"
+            android:background="@android:color/transparent"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</FrameLayout>

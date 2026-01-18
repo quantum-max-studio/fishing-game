@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.FishAquarium" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/water_mid</item>
+        <item name="colorPrimaryDark">@color/water_deep</item>
+        <item name="colorAccent">@color/gold</item>
+        <item name="android:windowBackground">@color/water_deep</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/water_deep</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Splash theme with fullscreen -->
+    <style name="Theme.FishAquarium.Splash" parent="Theme.FishAquarium">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
